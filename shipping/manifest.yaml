@@ -6,8 +6,8 @@ metadata:
 data:
     CART_ENDPOINT: "cart:8080"
     DB_HOST: "mysql"
-    DB_USER: "c2hpcHBpbmc=" # shipping
-    DB_PASSWORD: "Um9ib1Nob3BAMQ==" # RoboShop@1
+    DB_USER: "shipping"
+    DB_PASSWORD: "RoboShop@1"
 ---
 apiVersion: apps/v1
 kind: Deployment
