@@ -21,15 +21,15 @@ metadata:
     component: shipping
     tier: backend
 
-  spec:
+spec:
     replicas: 1
-    selectors:
+    selector:
       matchLabels:
         project: roboshop
         component: shipping
         tier: backend
 
-      template:
+    template:
         metadata:
           labels:
             project: roboshop
