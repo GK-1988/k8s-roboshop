@@ -34,15 +34,15 @@ metadata:
     component: payment
     tier: backend
 
-  spec:
+spec:
     replicas: 1
-    selectors:
+    selector:
       matchLabels:
         project: roboshop
         component: payment
         tier: backend
 
-      template:
+    template:
         metadata:
           labels:
             project: roboshop
