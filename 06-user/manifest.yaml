@@ -37,7 +37,7 @@ metadata:
         spec:
           containers:
           - name: user
-            image: krishnalukka226/user:1.0.0
+            image: krishna226/user:1.0.0
             ports:
             - containerPort: 8080
             envFrom:

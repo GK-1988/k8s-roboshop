@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
       - name: redis
-        image: krishnalukka226/redis:1.0.0
+        image: krishna226/redis:1.0.0
         ports:
         - containerPort: 6379
 

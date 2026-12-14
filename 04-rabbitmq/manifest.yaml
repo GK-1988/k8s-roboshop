@@ -27,7 +27,7 @@ metadata:
       spec:
         containers:
         - name: rabbitmq
-          image: krishnalukka226/rabbitmq:1.0.0
+          image: krishna226/rabbitmq:1.0.0
           ports:
           - containerPort: 5672
 

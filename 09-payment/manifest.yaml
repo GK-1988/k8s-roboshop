@@ -52,7 +52,7 @@ metadata:
         spec:
           containers:
           - name: payment
-            image: krishnalukka226/payment:1.0.0
+            image: krishna226/payment:1.0.0
             ports:
             - containerPort: 8080
             envFrom:

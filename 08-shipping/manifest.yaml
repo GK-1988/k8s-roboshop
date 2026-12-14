@@ -39,7 +39,7 @@ metadata:
         spec:
           containers:
           - name: shipping
-            image: krishnalukka226/shipping:1.0.0
+            image: krishna226/shipping:1.0.0
             ports:
             - containerPort: 8080
             envFrom:

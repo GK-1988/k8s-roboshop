@@ -38,7 +38,7 @@ metadata:
         spec:
           containers:
           - name: cart
-            image: krishnalukka226/cart:1.0.0
+            image: krishna226/cart:1.0.0
             ports:
             - containerPort: 8080
             envFrom:
