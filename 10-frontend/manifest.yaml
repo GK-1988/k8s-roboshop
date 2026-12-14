@@ -9,7 +9,6 @@ metadata:
     component: frontend
     trier: frontend
 
-
 spec:
     replicas: 1
     selector:
@@ -23,7 +22,6 @@ spec:
           project: roboshop
           component: frontend
           tier: frontend
-
       spec:
         containers:
         - name: frontend
