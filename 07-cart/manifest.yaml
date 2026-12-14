@@ -47,7 +47,7 @@ metadata:
 
 ---
 apiVersion: v1
-kind: service
+kind: Service
 metadata: 
   name: cart
   namespace: roboshop
