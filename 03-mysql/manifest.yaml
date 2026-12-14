@@ -10,26 +10,26 @@ metadata:
     trier: db
 
 
-  spec:
-    replicas: 1
-    selector:
-      matchLabels:
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      project: roboshop
+      component: mysql
+      tier: db
+  template:
+    metadata:
+      labels:
         project: roboshop
         component: mysql
         tier: db
-    template:
-      metadata:
-        labels:
-          project: roboshop
-          component: mysql
-          tier: db
 
-      spec:
-        containers:
-        - name: mysql
-          image: krishna226/mysql:1.0.0
-          ports:
-          - containerPort: 6379
+    spec:
+      containers:
+      - name: mysql
+        image: krishna226/mysql:1.0.0
+        ports:
+        - containerPort: 6379
 
 ---
 apiVersion: v1
