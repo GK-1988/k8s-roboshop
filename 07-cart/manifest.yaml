@@ -28,22 +28,22 @@ spec:
       component: cart
       tier: backend
 
-    template:
-      metadata:
-        labels:
-          project: roboshop
-          component: cart
-          tier: backend
+  template:
+    metadata:
+      labels:
+        project: roboshop
+        component: cart
+        tier: backend
 
-      spec:
-        containers:
-        - name: cart
-          image: krishna226/cart:1.0.0
-          ports:
-          - containerPort: 8080
-          envFrom:
-          - configMapRef:
-              name: cart
+    spec:
+      containers:
+      - name: cart
+        image: krishna226/cart:1.0.0
+        ports:
+        - containerPort: 8080
+        envFrom:
+        - configMapRef:
+            name: cart
 
 ---
 apiVersion: v1
