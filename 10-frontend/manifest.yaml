@@ -26,8 +26,8 @@ spec:
         containers:
         - name: frontend
           image: krishna226/frontend:1.0.0
-        ports:
-        - containerPort: 80
+          ports:
+          - containerPort: 80
 
 ---
 apiVersion: v1
