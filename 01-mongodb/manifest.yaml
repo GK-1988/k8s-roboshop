@@ -40,10 +40,10 @@ spec:
     project: roboshop
     component: mongodb
     tier: db
-ports:
-- protocol: TCP
-  port: 27017 # service port
-  targetPort: 27017 # container port
+  ports:
+  - protocol: TCP
+    port: 27017 # service port
+    targetPort: 27017 # container port
 
 
 

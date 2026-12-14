@@ -43,10 +43,10 @@ spec:
     project: roboshop
     component: mysql
     tier: db
-ports:
-- protocol: TCP
-  port: 3306 # service port
-  targetPort: 3306 # container port
+  ports:
+  - protocol: TCP
+    port: 3306 # service port
+    targetPort: 3306 # container port
 
 
 

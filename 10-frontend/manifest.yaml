@@ -45,10 +45,10 @@ spec:
     project: roboshop
     component: frontend
     tier: frontend
-ports:
-- protocol: TCP
-  port: 80 # service port
-  targetPort: 80 # container port
+  ports:
+  - protocol: TCP
+    port: 80 # service port
+    targetPort: 80 # container port
 
 
 

@@ -43,10 +43,10 @@ spec:
     project: roboshop
     component: redis
     tier: db
-ports:
-- protocol: TCP
-  port: 6379 # service port
-  targetPort: 6379 # container port
+  ports:
+  - protocol: TCP
+    port: 6379 # service port
+    targetPort: 6379 # container port
 
 
 

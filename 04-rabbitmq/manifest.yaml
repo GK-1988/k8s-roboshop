@@ -43,10 +43,10 @@ spec:
     project: roboshop
     component: rabbitmq
     tier: db
-ports:
-- protocol: TCP
-  port: 5672 # service port
-  targetPort: 5672 # container port
+  ports:
+  - protocol: TCP
+    port: 5672 # service port
+    targetPort: 5672 # container port
 
 
 
