@@ -1,6 +1,5 @@
 apiVersion: apps/v1
 kind: Deployment
-
 metadata: 
   name: mongodb
   namespace: roboshop
@@ -8,11 +7,8 @@ metadata:
     project: roboshop
     component: mongodb
     trier: db
-
-
-  spec:
+spec:
     replicas: 1
-
     selector:
       matchLabels:
         project: roboshop
