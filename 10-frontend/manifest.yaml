@@ -12,7 +12,6 @@ metadata:
 
   spec:
     replicas: 1
-
     selector:
       matchLabels:
         project: roboshop
