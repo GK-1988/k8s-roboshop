@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata: 
+  name: mongodb
+  namespace: roboshop
+  labels:
+    project: roboshop
+    component: mongodb
+    trier: db
+
+
+  spec:
+    replicas: 1
+
+    selector:
+      matchLabels:
+        project: roboshop
+        component: mongodb
+        tier: db
+    template:
+      metadata:
+        labels:
+          project: roboshop
+          component: mongodb
+          tier: db
+
+      spec:
+        containers:
+        - name: mongodb
+          image: krishnalukka226/mongodb:1.0.0
+        ports:
+        - containerPort: 27017
+
+---
+apiVersion: v1
+kind: service
+metadata:
+  name: mongodb
+  namespace: roboshop
+
+spec:
+  selector:
+    project: roboshop
+    component: mongodb
+    tier: db
+ports:
+- protocol: TCP
+  port: 27017 # service port
+  targetPort: 27017 # container port
+
+
+
+
+
+

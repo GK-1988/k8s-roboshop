@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata: 
+  name: rabbitmq
+  namespace: roboshop
+  labels:
+    project: roboshop
+    component: rabbitmq
+    trier: db
+
+
+  spec:
+    replicas: 1
+
+    selector:
+      matchLabels:
+        project: roboshop
+        component: rabbitmq
+        tier: db
+    template:
+      metadata:
+        labels:
+          project: roboshop
+          component: rabbitmq
+          tier: db
+
+      spec:
+        containers:
+        - name: rabbitmq
+          image: krishnalukka226/rabbitmq:1.0.0
+        ports:
+        - containerPort: 
+
+---
+apiVersion: v1
+kind: service
+metadata:
+  name: rabbitmq
+  namespace: roboshop
+
+spec:
+  selector:
+    project: roboshop
+    component: rabbitmq
+    tier: db
+ports:
+- protocol: TCP
+  port: 5672 # service port
+  targetPort: 5672 # container port
+
+
+
+
+
+
