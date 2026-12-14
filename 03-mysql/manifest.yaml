@@ -1,6 +1,14 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: mysql
+  namespace: roboshop
+type: Opaque
+data:
+  MYSQL_ALLOW_EMPTY_PASSWORD: "eWVzCg=="
+---
 apiVersion: apps/v1
 kind: Deployment
-
 metadata: 
   name: mysql
   namespace: roboshop
@@ -8,7 +16,6 @@ metadata:
     project: roboshop
     component: mysql
     trier: db
-
 
 spec:
   replicas: 1
@@ -30,6 +37,9 @@ spec:
         image: krishna226/mysql:1.0.0
         ports:
         - containerPort: 6379
+        envFrom:
+        - secretRef:
+            name: mysql
 
 ---
 apiVersion: v1

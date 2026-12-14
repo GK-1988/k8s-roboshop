@@ -10,26 +10,26 @@ metadata:
     trier: db
 
 
-  spec:
-    replicas: 1
-    selector:
-      matchLabels:
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      project: roboshop
+      component: rabbitmq
+      tier: db
+  template:
+    metadata:
+      labels:
         project: roboshop
         component: rabbitmq
         tier: db
-    template:
-      metadata:
-        labels:
-          project: roboshop
-          component: rabbitmq
-          tier: db
 
-      spec:
-        containers:
-        - name: rabbitmq
-          image: krishna226/rabbitmq:1.0.0
-          ports:
-          - containerPort: 5672
+    spec:
+      containers:
+      - name: rabbitmq
+        image: krishna226/rabbitmq:1.0.0
+        ports:
+        - containerPort: 5672
 
 ---
 apiVersion: v1

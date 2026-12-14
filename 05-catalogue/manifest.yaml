@@ -18,7 +18,7 @@ metadata:
     component: catalogue
     tier: backend
 
-  spec:
+spec:
     replicas: 1
     selector:
       matchLabels:
@@ -26,14 +26,14 @@ metadata:
         component: catalogue
         tier: backend
 
-      template:
-        metadata:
+    template:
+      metadata:
           labels:
             project: roboshop
             component: catalogue
             tier: backend
 
-        spec:
+      spec:
           containers:
           - name: catalogue
             image: krishna226/catalogue:1.0.0
