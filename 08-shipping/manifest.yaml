@@ -56,7 +56,7 @@ spec:
   selector:
     project: roboshop
     component: shipping
-    teir: backend
+    tier: backend
   ports:
   - protocol: TCP
     port: 8080
