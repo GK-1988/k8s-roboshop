@@ -21,7 +21,7 @@ metadata:
 
 spec:
     replicas: 1
-    selectors:
+    selector:
       matchLabels:
         project: roboshop
         component: user
@@ -29,20 +29,20 @@ spec:
 
     template:
       metadata:
-        labels:
-          project: roboshop
-          component: user
-          tier: backend
+          labels:
+            project: roboshop
+            component: user
+            tier: backend
 
       spec:
-        containers:
-        - name: user
-          image: krishna226/user:1.0.0
-          ports:
-          - containerPort: 8080
-          envFrom:
-          - configMapRef:
-              name: user
+          containers:
+          - name: user
+            image: krishna226/user:1.0.0
+            ports:
+            - containerPort: 8080
+            envFrom:
+              - configMapRef:
+                  name: user
 
 ---
 apiVersion: v1
