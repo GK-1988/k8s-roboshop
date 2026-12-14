@@ -10,7 +10,7 @@ metadata:
     trier: frontend
 
 
-  spec:
+spec:
     replicas: 1
     selector:
       matchLabels:
