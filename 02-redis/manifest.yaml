@@ -9,27 +9,26 @@ metadata:
     component: redis
     trier: db
 
-
-  spec:
-    replicas: 1
-    selector:
-      matchLabels:
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      project: roboshop
+      component: redis
+      tier: db
+  template:
+    metadata:
+      labels:
         project: roboshop
         component: redis
         tier: db
-    template:
-      metadata:
-        labels:
-          project: roboshop
-          component: redis
-          tier: db
 
-      spec:
-        containers:
-        - name: redis
-          image: krishnalukka226/redis:1.0.0
-          ports:
-          - containerPort: 6379
+    spec:
+      containers:
+      - name: redis
+        image: krishnalukka226/redis:1.0.0
+        ports:
+        - containerPort: 6379
 
 ---
 apiVersion: v1
