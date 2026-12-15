@@ -36,7 +36,7 @@ spec:
       - name: mysql
         image: krishna226/mysql:1.0.0
         ports:
-        - containerPort: 6379
+        - containerPort: 3306
         envFrom:
         - secretRef:
             name: mysql
