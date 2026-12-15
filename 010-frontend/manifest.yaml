@@ -160,9 +160,9 @@ spec:
             subPath: nginx.conf
         volumes:
         - name: nginx-config
-          ConfigMap:
+          configMap:
             name: frontend
-            item:
+            items:
             - key: nginx.conf
               path: nginx.conf
 
