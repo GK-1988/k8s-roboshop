@@ -160,12 +160,12 @@ spec:
             subPath: nginx.conf
         volumes:
         - name: nginx-config
-          configMap:
+          ConfigMap:
             name: frontend
             item:
             - key: nginx.conf
               path: nginx.conf
-              
+
 
 ---
 apiVersion: v1
