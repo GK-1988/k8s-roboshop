@@ -40,7 +40,7 @@ spec:
         - secretRef:
             name: rabbitmq
 
-        readynessProbe:
+        readinessProbe:
           tcpSocket:
             port: 5672
 
