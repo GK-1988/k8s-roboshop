@@ -41,13 +41,21 @@ spec:
         - secretRef:
             name: mysql
 
+        startupProbe:
+          tcpSocket:
+            port: 3306
+          periodSeconds: 10
+          failureThreshold: 30
+
         readinessProbe:
           tcpSocket:
             port: 3306
+          initialDelaySeconds: 10
 
         livenessProbe:
           tcpSocket:
             port: 3306
+          initialDelaySeconds: 60
 
 ---
 apiVersion: v1
