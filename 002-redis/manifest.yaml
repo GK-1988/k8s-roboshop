@@ -32,11 +32,11 @@ spec:
 
         readinessProbe:
             tcpSocket:
-              port: 27017
+              port: 6379
            
         livenessProbe:
             tcpSocket:
-              port: 27017
+              port: 6379
 
 ---
 apiVersion: v1
