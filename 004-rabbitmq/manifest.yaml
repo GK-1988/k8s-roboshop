@@ -10,7 +10,6 @@ data:
 ---
 apiVersion: apps/v1
 kind: Deployment
-
 metadata: 
   name: rabbitmq
   namespace: roboshop
@@ -18,8 +17,6 @@ metadata:
     project: roboshop
     component: rabbitmq
     tier: db
-
-
 spec:
   replicas: 1
   selector:
@@ -33,7 +30,6 @@ spec:
         project: roboshop
         component: rabbitmq
         tier: db
-
     spec:
       containers:
       - name: rabbitmq
