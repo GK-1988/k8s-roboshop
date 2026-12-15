@@ -28,28 +28,27 @@ spec:
           image: krishna226/frontend:1.0.0
           ports:
           - containerPort: 80
-
           
-            startupProbe:
-              httpGet:
-                path: /health
-                port: 80
-              periodSeconds: 10
-              failureThreshold: 20
+          startupProbe:
+            httpGet:
+              path: /health
+              port: 80
+            periodSeconds: 10
+            failureThreshold: 20
 
-            readinessProbe:
-              httpGet:
-                path: /health
-                port: 80
-              initialDelaySeconds: 10
-              periodSeconds: 10
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 80
+            initialDelaySeconds: 10
+            periodSeconds: 10
 
-            livenessProbe:
-              httpGet:
-                path: /health
-                port: 80
-              initialDelaySeconds: 20
-              periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 80
+            initialDelaySeconds: 20
+            periodSeconds: 10
 
 ---
 apiVersion: v1
